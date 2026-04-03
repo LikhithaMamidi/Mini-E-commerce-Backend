@@ -1,0 +1,3 @@
+-- Optional manual ADMIN seed (normally handled by auth-service AdminUserInitializer at startup).
+-- If you prefer SQL-only, create the users table first (start auth-service once), then replace
+-- the password value with a BCrypt hash for your chosen password and run against auth_db.
